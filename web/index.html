@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="支持流式回复与 Markdown 的 AI 售后客服" />
+    <title>AI 售后小助手</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img">
+            <path d="M7 7.5A5 5 0 0 1 12 3h2a5 5 0 0 1 5 5v4a5 5 0 0 1-5 5h-2.3L7 20v-3.4A5 5 0 0 1 4 12V8a5 5 0 0 1 3-4.6" />
+            <path d="M8 10h8M8 13h5" />
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <h1>售后小助手</h1>
+          <p>订单、物流、退款与售后，随时为你处理</p>
+        </div>
+        <div id="connectionStatus" class="connection-status">
+          <span class="status-dot"></span>
+          <span>服务检测中</span>
+        </div>
+      </header>
+
+      <section id="conversation" class="conversation" role="log" aria-live="polite" aria-label="聊天记录">
+        <article class="message assistant-message">
+          <div class="avatar assistant-avatar" aria-hidden="true">AI</div>
+          <div class="message-column">
+            <div class="message-meta">售后小助手</div>
+            <div class="bubble assistant-bubble markdown-body">
+              <p>你好，我是你的售后小助手。你可以直接问我：</p>
+              <ul>
+                <li>查询订单或物流进度</li>
+                <li>查询库存、退款状态</li>
+                <li>描述故障并创建售后工单</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <div id="quickPrompts" class="quick-prompts" aria-label="快捷提问">
+          <button type="button" data-prompt="帮我查下订单 20241108001 什么时候发货？">查订单进度</button>
+          <button type="button" data-prompt="扫地机 X1 还有货吗？">查商品库存</button>
+          <button type="button" data-prompt="帮我查询订单 20241108003 的退款进度">查退款状态</button>
+        </div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form id="chatForm" class="composer">
+          <textarea id="messageInput" rows="1" maxlength="4000" placeholder="请输入你的问题…" aria-label="输入消息"></textarea>
+          <button id="sendButton" class="send-button" type="submit" aria-label="发送消息">
+            <svg class="send-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-8-5 16-3-6-8-2Zm8 2 8-10" /></svg>
+            <svg class="stop-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2" /></svg>
+          </button>
+        </form>
+        <p class="composer-hint"><kbd>Enter</kbd> 发送 · <kbd>Shift</kbd> + <kbd>Enter</kbd> 换行</p>
+      </footer>
+    </main>
+
+    <template id="messageTemplate">
+      <article class="message">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="message-column">
+          <div class="message-meta"></div>
+          <div class="bubble"></div>
+          <div class="message-status" aria-live="polite"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="/static/markdown.js"></script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

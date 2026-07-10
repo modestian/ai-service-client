@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/
+outputs/session_archive_*.json
