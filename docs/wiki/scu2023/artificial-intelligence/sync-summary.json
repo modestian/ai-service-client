@@ -1,0 +1,11 @@
+{
+  "output": "D:\\SichuanUniversity\\Suncaper\\AI-Service-Client\\docs\\wiki\\scu2023\\artificial-intelligence",
+  "pages": 158,
+  "attachments": 0,
+  "attachment_failures": [],
+  "warnings": [
+    "Broken local link in docs\\wiki\\scu2023\\artificial-intelligence\\pages\\04. 人工智能--183666238\\07. 检索增强生成- RAG--184582234\\02. 搭建RAG系统--184582254\\03. 索引流水线：从 PDF 到 OpenSearch--184582258\\index.md: images/xxx.png",
+    "Broken local link in docs\\wiki\\scu2023\\artificial-intelligence\\pages\\04. 人工智能--183666238\\09. Transformer与大模型--183666575\\08. 语义搜索与RAG--183666830\\01. 语言模型驱动的语义搜索实践--183666834\\index.md: mean average precision，mAP"
+  ],
+  "elapsed_seconds": 79.07
+}

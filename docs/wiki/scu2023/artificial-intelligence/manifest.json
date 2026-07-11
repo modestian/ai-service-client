@@ -1,0 +1,1589 @@
+{
+  "source": "https://wiki.suncaper.net",
+  "space_key": "scu2023",
+  "root_page_id": "183666238",
+  "synced_at": "2026-07-11T03:41:55+00:00",
+  "page_count": 158,
+  "pages": [
+    {
+      "id": "183666238",
+      "title": "04. 人工智能",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666238",
+      "version": 2,
+      "updated_at": "2026-07-05T14:34:06.865Z",
+      "depth": 0,
+      "local_markdown": "pages/04. 人工智能--183666238/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666239",
+      "title": "01. Python",
+      "url": "https://wiki.suncaper.net/display/scu2023/01.+Python",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:16.403Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/01. Python--183666239/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666240",
+      "title": "02.  Numpy科学计算",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666240",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:16.427Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666269",
+      "title": "01. Numpy快速入门",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666269",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:16.746Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/01. Numpy快速入门--183666269/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666296",
+      "title": "02. Ndarray 对象",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666296",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.055Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/02. Ndarray 对象--183666296/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666303",
+      "title": "03. Numpy - 数据类型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666303",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.168Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/03. Numpy - 数据类型--183666303/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666304",
+      "title": "04. 数组属性",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666304",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.203Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/04. 数组属性--183666304/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666305",
+      "title": "05. 数组创建",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666305",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.238Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/05. 数组创建--183666305/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666313",
+      "title": "06. 索引、切片和迭代",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666313",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.376Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/06. 索引、切片和迭代--183666313/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666323",
+      "title": "07. 数组元素值的替换",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666323",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.554Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/07. 数组元素值的替换--183666323/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666335",
+      "title": "08. 算术运算",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666335",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.764Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/08. 算术运算--183666335/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666341",
+      "title": "09. 形状操纵",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666341",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:17.892Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/09. 形状操纵--183666341/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666353",
+      "title": "10. 拷贝和视图",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666353",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.129Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/10. 拷贝和视图--183666353/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666354",
+      "title": "11. 线性代数",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666354",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.174Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/11. 线性代数--183666354/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666356",
+      "title": "12. 广播",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666356",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.305Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/12. 广播--183666356/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666359",
+      "title": "13. 统计函数",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666359",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.398Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/13. 统计函数--183666359/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666362",
+      "title": "14. Matplotlib快速教程",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666362",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.494Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/14. Matplotlib快速教程--183666362/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666372",
+      "title": "15. 案例-股票分析及常用函数",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666372",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.674Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/15. 案例-股票分析及常用函数--183666372/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666374",
+      "title": "作业三 Numpy图像处理与压缩",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666374",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:18.744Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/作业三 Numpy图像处理与压缩--183666374/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666397",
+      "title": "01. SVD(奇异值分解)简述",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666397",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.146Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/作业三 Numpy图像处理与压缩--183666374/01. SVD(奇异值分解)简述--183666397/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666413",
+      "title": "练习-Numpy100题（无答案）",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666413",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.464Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/练习-Numpy100题（无答案）--183666413/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666414",
+      "title": "练习-Numpy100题（有答案）",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666414",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.633Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/02. Numpy科学计算--183666240/练习-Numpy100题（有答案）--183666414/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666415",
+      "title": "03. Pandas 数据预处理",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666415",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.680Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666416",
+      "title": "3.3.1 Pandas快速开始",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666416",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.702Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.1 Pandas快速开始--183666416/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666429",
+      "title": "3.3.2 Pandas 操作入门",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666429",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.929Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.2 Pandas 操作入门--183666429/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666450",
+      "title": "3.3.3 数据加载与存储",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666450",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.186Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666451",
+      "title": "01. 常见格式读取",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666451",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.231Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666452",
+      "title": "01. 读取 Excel 文件",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666452",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.262Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/01. 读取 Excel 文件--183666452/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666455",
+      "title": "02. 读取 TXT 文件",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666455",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.323Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/02. 读取 TXT 文件--183666455/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666459",
+      "title": "03. 读取 JSON 文件",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666459",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.397Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/03. 读取 JSON 文件--183666459/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666460",
+      "title": "04. 读取 SQL",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666460",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.433Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/04. 读取 SQL--183666460/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666462",
+      "title": "05. 读取网页",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666462",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.486Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/05. 读取网页--183666462/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666464",
+      "title": "06. 读取剪贴板",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666464",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.537Z",
+      "depth": 4,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/01. 常见格式读取--183666451/06. 读取剪贴板--183666464/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666465",
+      "title": "02. 常见数据创建",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666465",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.570Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/02. 常见数据创建--183666465/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666472",
+      "title": "03. 数据存储",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666472",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.684Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.3 数据加载与存储--183666450/03. 数据存储--183666472/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666473",
+      "title": "3.3.4 数据预览与预处理",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666473",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.725Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.4 数据预览与预处理--183666473/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666474",
+      "title": "01. 数据预览",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666474",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.759Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.4 数据预览与预处理--183666473/01. 数据预览--183666474/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666476",
+      "title": "02. 缺失值检查与处理",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666476",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.838Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.4 数据预览与预处理--183666473/02. 缺失值检查与处理--183666476/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666479",
+      "title": "03. 重复值检查与处理",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666479",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.911Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.4 数据预览与预处理--183666473/03. 重复值检查与处理--183666479/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666481",
+      "title": "3.3.5  数据探索与描述性统计分析",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666481",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:20.973Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.5 数据探索与描述性统计分析--183666481/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666486",
+      "title": "3.3.6 数据修改与筛选",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666486",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.068Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据修改与筛选--183666486/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666487",
+      "title": "数据修改",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666487",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.095Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据修改与筛选--183666486/数据修改--183666487/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666490",
+      "title": "数据筛选",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666490",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.195Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据修改与筛选--183666486/数据筛选--183666490/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666491",
+      "title": "3.3.6 数据分组与聚合",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666491",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.250Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据分组与聚合--183666491/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666492",
+      "title": "数据分组",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666492",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.281Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据分组与聚合--183666491/数据分组--183666492/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666495",
+      "title": "数据聚合",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666495",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.372Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.6 数据分组与聚合--183666491/数据聚合--183666495/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666496",
+      "title": "3.3.7 数据合并",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666496",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.412Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.7 数据合并--183666496/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666497",
+      "title": "concat - 数据拼接",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666497",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.445Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.7 数据合并--183666496/concat - 数据拼接--183666497/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666498",
+      "title": "join - 横向连接",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666498",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.478Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.7 数据合并--183666496/join - 横向连接--183666498/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666499",
+      "title": "merge - 数据连接",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666499",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.509Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.7 数据合并--183666496/merge - 数据连接--183666499/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666500",
+      "title": "3.3.8 数据透视",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666500",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.543Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.8 数据透视--183666500/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666421",
+      "title": "3.3.10 pandas中的时间操作",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666421",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.779Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.10 pandas中的时间操作--183666421/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666422",
+      "title": "3.3.11 Pandas 实战",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666422",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.803Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.11 Pandas 实战--183666422/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666423",
+      "title": "911电话数据分析",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666423",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:19.826Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/3.3.11 Pandas 实战--183666422/911电话数据分析--183666423/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666501",
+      "title": "作业四-火警呼叫分析",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666501",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:21.582Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/03. Pandas 数据预处理--183666415/作业四-火警呼叫分析--183666501/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582182",
+      "title": "04. LangChain",
+      "url": "https://wiki.suncaper.net/display/scu2023/04.+LangChain",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:52.252Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582187",
+      "title": "01. 核心概念",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582187",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:52.328Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/01. 核心概念--184582187/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582198",
+      "title": "02. 一个简单的入门案例",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582198",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:52.518Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/02. 一个简单的入门案例--184582198/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582201",
+      "title": "03. 核心组件概述",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582201",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:52.629Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/03. 核心组件概述--184582201/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582208",
+      "title": "04. 提示词-Prompt Template",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582208",
+      "version": 2,
+      "updated_at": "2026-07-08T05:19:05.551Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/04. 提示词-Prompt Template--184582208/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582212",
+      "title": "05. 输出解析器-Output Parsers",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582212",
+      "version": 2,
+      "updated_at": "2026-07-08T05:26:04.926Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/05. 输出解析器-Output Parsers--184582212/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582214",
+      "title": "06. 链-Chains",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582214",
+      "version": 2,
+      "updated_at": "2026-07-08T05:29:39.760Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/06. 链-Chains--184582214/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582220",
+      "title": "07. LangChain 对话记忆 (Memory)",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582220",
+      "version": 2,
+      "updated_at": "2026-07-08T14:48:03.537Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/07. LangChain 对话记忆 (Memory)--184582220/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582227",
+      "title": "08. 工具&智能体-Tools & Agents",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582227",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:53.462Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/08. 工具&智能体-Tools & Agents--184582227/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582232",
+      "title": "09. 中间件-Middleware",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582232",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:53.607Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/09. 中间件-Middleware--184582232/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582277",
+      "title": "11. 流式输出",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582277",
+      "version": 4,
+      "updated_at": "2026-07-09T05:33:11.224Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/11. 流式输出--184582277/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582278",
+      "title": "作业一：智能客服与自动工单生成系统",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582278",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.792Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/作业一：智能客服与自动工单生成系统--184582278/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582320",
+      "title": "作业二：AI 售后自动接待系统 2.0",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582320",
+      "version": 2,
+      "updated_at": "2026-07-09T15:17:35.225Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/04. LangChain--184582182/作业二：AI 售后自动接待系统 2.0--184582320/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666561",
+      "title": "05. Vue3 前端集成与全栈联调",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666561",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.495Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/05. Vue3 前端集成与全栈联调--183666561/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666562",
+      "title": "01. FastAPI 后端架构",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666562",
+      "version": 4,
+      "updated_at": "2026-07-10T02:05:57.689Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/05. Vue3 前端集成与全栈联调--183666561/01. FastAPI 后端架构--183666562/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666563",
+      "title": "02. 流式接口SSE",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666563",
+      "version": 3,
+      "updated_at": "2026-07-09T15:11:17.313Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/05. Vue3 前端集成与全栈联调--183666561/02. 流式接口SSE--183666563/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666564",
+      "title": "03. 前端 Vue SSE 对接",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666564",
+      "version": 3,
+      "updated_at": "2026-07-09T15:17:08.715Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/05. Vue3 前端集成与全栈联调--183666561/03. 前端 Vue SSE 对接--183666564/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582365",
+      "title": "06. Docker AI相关软件安装",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582365",
+      "version": 3,
+      "updated_at": "2026-07-10T04:34:49.262Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/06. Docker AI相关软件安装--184582365/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582234",
+      "title": "07. 检索增强生成- RAG",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582234",
+      "version": 2,
+      "updated_at": "2026-07-10T04:19:33.686Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582236",
+      "title": "01. RAG介绍",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582236",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.392Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582237",
+      "title": "01. 大模型的局限性",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582237",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.430Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/01. 大模型的局限性--184582237/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582238",
+      "title": "02. RAG简介",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582238",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.478Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/02. RAG简介--184582238/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582241",
+      "title": "03. RAG与微调",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582241",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.632Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/03. RAG与微调--184582241/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582242",
+      "title": "04. RAG应用场景",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582242",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.696Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/04. RAG应用场景--184582242/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582243",
+      "title": "05. RAG架构演进",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582243",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:55.760Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/05. RAG架构演进--184582243/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582249",
+      "title": "06. RAG 效果评估",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582249",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:56.054Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/01. RAG介绍--184582236/06. RAG 效果评估--184582249/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582254",
+      "title": "02. 搭建RAG系统",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582254",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:57.893Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582255",
+      "title": "01. 系统架构",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582255",
+      "version": 2,
+      "updated_at": "2026-07-10T13:17:28.373Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/01. 系统架构--184582255/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582257",
+      "title": "02. OpenSearch基础操作",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582257",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.043Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/02. OpenSearch基础操作--184582257/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582258",
+      "title": "03. 索引流水线：从 PDF 到 OpenSearch",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582258",
+      "version": 4,
+      "updated_at": "2026-07-10T14:13:16.583Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/03. 索引流水线：从 PDF 到 OpenSearch--184582258/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582260",
+      "title": "04. 检索：向量检索、BM25、混合检索",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582260",
+      "version": 4,
+      "updated_at": "2026-07-10T14:27:32.251Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/04. 检索：向量检索、BM25、混合检索--184582260/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582261",
+      "title": "05. 生成：LCEL RAG 链 + 历史对话 + 查询重述",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582261",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.205Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 搭建RAG系统--184582254/05. 生成：LCEL RAG 链 + 历史对话 + 查询重述--184582261/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582262",
+      "title": "02. 文档加载器 Document Loaders",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582262",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.278Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/02. 文档加载器 Document Loaders--184582262/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582263",
+      "title": "03. 文档拆分器 Text Splitters",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582263",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.305Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/03. 文档拆分器 Text Splitters--184582263/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582266",
+      "title": "04. 文本嵌入模型 Text Embedding Models",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582266",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.418Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/04. 文本嵌入模型 Text Embedding Models--184582266/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582267",
+      "title": "05. 向量存储 Vector Stores",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582267",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.469Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/05. 向量存储 Vector Stores--184582267/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582271",
+      "title": "06. 检索器(召回器) Retrievers",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582271",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.560Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/06. 检索器(召回器) Retrievers--184582271/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582272",
+      "title": "07. 结合LLM",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582272",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.586Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/07. 结合LLM--184582272/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582273",
+      "title": "08.  本地私有化调用 Embedding 模型批量生成稠密向量",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582273",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.610Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/08. 本地私有化调用 Embedding 模型批量生成稠密向量--184582273/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582274",
+      "title": "09. Opensearch向量存储与KNN 稠密向量检索",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582274",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.649Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/09. Opensearch向量存储与KNN 稠密向量检索--184582274/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582275",
+      "title": "10. 混合检索",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582275",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.699Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/10. 混合检索--184582275/index.md",
+      "attachments": []
+    },
+    {
+      "id": "184582276",
+      "title": "11.重排序",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=184582276",
+      "version": 1,
+      "updated_at": "2026-07-07T16:26:58.732Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/07. 检索增强生成- RAG--184582234/11.重排序--184582276/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666567",
+      "title": "08. 高级智能体开发",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666567",
+      "version": 2,
+      "updated_at": "2026-07-10T04:33:13.046Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666568",
+      "title": "01. LangGraph",
+      "url": "https://wiki.suncaper.net/display/scu2023/01.+LangGraph",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.652Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666569",
+      "title": "01. 快速了解LangGraph",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666569",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.673Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/01. 快速了解LangGraph--183666569/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666571",
+      "title": "02. LangGraph核心组件",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666571",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.723Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/02. LangGraph核心组件--183666571/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666572",
+      "title": "03. 流程控制",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666572",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.752Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/03. 流程控制--183666572/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666573",
+      "title": "04. Human-in-the-loop(人机交互)",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666573",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.777Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/04. Human-in-the-loop(人机交互)--183666573/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666574",
+      "title": "05. 多智能体协作",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666574",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.798Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/08. 高级智能体开发--183666567/01. LangGraph--183666568/05. 多智能体协作--183666574/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666575",
+      "title": "09. Transformer与大模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666575",
+      "version": 2,
+      "updated_at": "2026-07-10T04:33:22.875Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666576",
+      "title": "01. 大模型概览",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666576",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:26.839Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/01. 大模型概览--183666576/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666607",
+      "title": "01. 语言人工智能发展史",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666607",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:27.251Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/01. 大模型概览--183666576/01. 语言人工智能发展史--183666607/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666636",
+      "title": "02. 驾驭大型语言模型：从开源工具到负责任的开发",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666636",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:27.615Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/01. 大模型概览--183666576/02. 驾驭大型语言模型：从开源工具到负责任的开发--183666636/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666641",
+      "title": "03. 第一个例子：文本生成",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666641",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:27.716Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/01. 大模型概览--183666576/03. 第一个例子：文本生成--183666641/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666642",
+      "title": "02. 词元（Token）与嵌入（Embedding）",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666642",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:27.759Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/02. 词元（Token）与嵌入（Embedding）--183666642/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666644",
+      "title": "01. LLM 的词元化（Tokenization）",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666644",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:27.834Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/02. 词元（Token）与嵌入（Embedding）--183666642/01. LLM 的词元化（Tokenization）--183666644/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666652",
+      "title": "02. 词元嵌入（Embedding）",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666652",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:28.039Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/02. 词元（Token）与嵌入（Embedding）--183666642/02. 词元嵌入（Embedding）--183666652/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666664",
+      "title": "03. LLM的内部机制",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666664",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:28.282Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/03. LLM的内部机制--183666664/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666699",
+      "title": "04. 文本分类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666699",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:28.812Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/04. 文本分类--183666699/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666703",
+      "title": "01. 电影情感分类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666703",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:28.915Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/04. 文本分类--183666699/01. 电影情感分类--183666703/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666711",
+      "title": "02. 利用嵌入向量的分类任务",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666711",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.048Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/04. 文本分类--183666699/02. 利用嵌入向量的分类任务--183666711/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666719",
+      "title": "03.使用生成式模型进行文本分类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666719",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.172Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/04. 文本分类--183666699/03.使用生成式模型进行文本分类--183666719/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666727",
+      "title": "05. 文本聚类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666727",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.304Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/05. 文本聚类--183666727/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666730",
+      "title": "01. 文本聚类的通用流程",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666730",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.366Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/05. 文本聚类--183666727/01. 文本聚类的通用流程--183666730/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666739",
+      "title": "02. 文本聚类到主题建模",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666739",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.507Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/05. 文本聚类--183666727/02. 文本聚类到主题建模--183666739/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666772",
+      "title": "06. 提示工程",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666772",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.927Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666774",
+      "title": "01. 使用文本生成模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666774",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:29.989Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/01. 使用文本生成模型--183666774/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666786",
+      "title": "02. 提示工程简介",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666786",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.254Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/02. 提示工程简介--183666786/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666792",
+      "title": "03. 高级提示工程",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666792",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.392Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/03. 高级提示工程--183666792/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666797",
+      "title": "04. 使用生成模型进行推理",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666797",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.502Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/04. 使用生成模型进行推理--183666797/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666802",
+      "title": "05. 输出验证",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666802",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.611Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/06. 提示工程--183666772/05. 输出验证--183666802/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666806",
+      "title": "07. 高级文本生成技术",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666806",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.710Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/07. 高级文本生成技术--183666806/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666808",
+      "title": "01. 模型输入/输出：基于LangChain加载量化模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666808",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.785Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/07. 高级文本生成技术--183666806/01. 模型输入_输出：基于LangChain加载量化模型--183666808/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666810",
+      "title": "02. 扩展LLM的能力",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666810",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:30.857Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/07. 高级文本生成技术--183666806/02. 扩展LLM的能力--183666810/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666818",
+      "title": "03. 构建LLM的对话回溯能力",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666818",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.003Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/07. 高级文本生成技术--183666806/03. 构建LLM的对话回溯能力--183666818/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666825",
+      "title": "04. 智能体：构建LLM应用",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666825",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.136Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/07. 高级文本生成技术--183666806/04. 智能体：构建LLM应用--183666825/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666830",
+      "title": "08. 语义搜索与RAG",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666830",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.254Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/08. 语义搜索与RAG--183666830/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666834",
+      "title": "01. 语言模型驱动的语义搜索实践",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666834",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.400Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/08. 语义搜索与RAG--183666830/01. 语言模型驱动的语义搜索实践--183666834/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666861",
+      "title": "02. RAG增强",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666861",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.745Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/08. 语义搜索与RAG--183666830/02. RAG增强--183666861/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666865",
+      "title": "09. 构建文本嵌入模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666865",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.818Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/09. 构建文本嵌入模型--183666865/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666866",
+      "title": "01. 嵌入概述",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666866",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.843Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/09. 构建文本嵌入模型--183666865/01. 嵌入概述--183666866/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666877",
+      "title": "02. 构建嵌入模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666877",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:31.996Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/09. 构建文本嵌入模型--183666865/02. 构建嵌入模型--183666877/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666882",
+      "title": "03. 微调嵌入模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666882",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.084Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/09. 构建文本嵌入模型--183666865/03. 微调嵌入模型--183666882/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666884",
+      "title": "04. 无监督学习",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666884",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.132Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/09. 构建文本嵌入模型--183666865/04. 无监督学习--183666884/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666889",
+      "title": "10. 为分类任务微调表示模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666889",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.217Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/10. 为分类任务微调表示模型--183666889/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666893",
+      "title": "01. 监督分类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666893",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.286Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/10. 为分类任务微调表示模型--183666889/01. 监督分类--183666893/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666901",
+      "title": "02. 少样本分类",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666901",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.406Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/10. 为分类任务微调表示模型--183666889/02. 少样本分类--183666901/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666908",
+      "title": "03. 基于掩码语言建模的继续预训练",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666908",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.522Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/10. 为分类任务微调表示模型--183666889/03. 基于掩码语言建模的继续预训练--183666908/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666913",
+      "title": "04. 命名实体识别",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666913",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.624Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/10. 为分类任务微调表示模型--183666889/04. 命名实体识别--183666913/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666917",
+      "title": "11. 微调生成模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666917",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.707Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666918",
+      "title": "01. LLM训练三步走：预训练、监督微调和偏好调优",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666918",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.743Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/01. LLM训练三步走：预训练、监督微调和偏好调优--183666918/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666923",
+      "title": "02. 监督微调",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666923",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:32.835Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/02. 监督微调--183666923/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666939",
+      "title": "03. 使用QLoRA进行指令微调",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666939",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.067Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/03. 使用QLoRA进行指令微调--183666939/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666941",
+      "title": "04. 评估生成模型",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666941",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.133Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/04. 评估生成模型--183666941/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666944",
+      "title": "05. 偏好优化、对齐",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666944",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.206Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/11. 微调生成模型--183666917/05. 偏好优化、对齐--183666944/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666948",
+      "title": "12. Transformer 与大模型应用开发提升",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666948",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.288Z",
+      "depth": 2,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666951",
+      "title": "01. Transformer与大模型开发",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666951",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.374Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/01. Transformer与大模型开发--183666951/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183666954",
+      "title": "02. Transformer架构揭秘",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183666954",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:33.505Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/02. Transformer架构揭秘--183666954/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183667007",
+      "title": "03. 现代大模型巡礼",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183667007",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:45.718Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/03. 现代大模型巡礼--183667007/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183667008",
+      "title": "04. 动手实践(一) - Hugging Face核心交互",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183667008",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:45.761Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/04. 动手实践(一) - Hugging Face核心交互--183667008/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183667011",
+      "title": "05. 动手实践(二) - 巧用 BAAI BGE Reranker 实现高效识别",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183667011",
+      "version": 1,
+      "updated_at": "2026-07-05T14:33:45.832Z",
+      "depth": 3,
+      "local_markdown": "pages/04. 人工智能--183666238/09. Transformer与大模型--183666575/12. Transformer 与大模型应用开发提升--183666948/05. 动手实践(二) - 巧用 BAAI BGE Reranker 实现高效识别--183667011/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183667012",
+      "title": "10. 项目要求",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183667012",
+      "version": 2,
+      "updated_at": "2026-07-10T04:33:38.191Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/10. 项目要求--183667012/index.md",
+      "attachments": []
+    },
+    {
+      "id": "183667014",
+      "title": "11. 文档提交",
+      "url": "https://wiki.suncaper.net/pages/viewpage.action?pageId=183667014",
+      "version": 2,
+      "updated_at": "2026-07-10T04:33:47.153Z",
+      "depth": 1,
+      "local_markdown": "pages/04. 人工智能--183666238/11. 文档提交--183667014/index.md",
+      "attachments": []
+    }
+  ]
+}
